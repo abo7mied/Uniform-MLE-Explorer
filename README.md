@@ -1,4 +1,4 @@
-# Uniform MLE Explorer — Quant Story
+# Uniform MLE Explorer
 
 **Live site:** [abo7mied.github.io](https://abo7mied.github.io)
 
