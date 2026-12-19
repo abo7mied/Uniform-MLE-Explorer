@@ -16,19 +16,10 @@ An interactive derivation and exploration of Maximum Likelihood Estimation for t
 
 The model is:
 
-$$X_i \sim \operatorname{Unif}(a\theta + b,\; c\theta + d)$$
+$$X_i \sim Unif(a\theta + b,\; c\theta + d)$$
 
 The MLE is a boundary estimator. The derivation covers all cases of `c − a` (positive, negative, zero, and degenerate).
 
-## Deployment
-
-This is a single `index.html` file. To publish on GitHub Pages:
-
-1. Push `index.html` to the `main` branch of `abo7mied/abo7mied.github.io`
-2. Go to **Settings → Pages → Source: Deploy from branch → main / root**
-3. The site will be live at `https://abo7mied.github.io` within ~60 seconds
-
-No build step. No dependencies to install. All libraries load from CDN (Chart.js 4.4.1, MathJax 3.2.2, Google Fonts).
 
 ---
 
